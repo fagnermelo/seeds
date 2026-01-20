@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Guias Purion</title>
+  <link>https://www.grupopurion.pt/blog/</link>
+  <description>Guias e artigos para escolher melhor: sementes, vaporizadores, acessórios, bem-estar e horticultura (conceitos gerais). Informação clara e responsável.</description>
+  <language>pt-PT</language>
+
+  <item>
+    <title>Como escolher sementes: o que comparar</title>
+    <link>https://www.grupopurion.pt/blog/como-escolher-sementes.html</link>
+    <guid>https://www.grupopurion.pt/blog/como-escolher-sementes.html</guid>
+    <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+    <description>Autoflorescentes, feminizadas, CBD e mais: um checklist simples para comparar sem confusão.</description>
+  </item>
+
+  <item>
+    <title>Como escolher um vaporizador</title>
+    <link>https://www.grupopurion.pt/blog/como-escolher-vaporizador.html</link>
+    <guid>https://www.grupopurion.pt/blog/como-escolher-vaporizador.html</guid>
+    <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+    <description>Portátil vs desktop, condução vs convecção e o que realmente importa no dia a dia.</description>
+  </item>
+
+  <item>
+    <title>Acessórios essenciais (sem excessos)</title>
+    <link>https://www.grupopurion.pt/blog/acessorios-essenciais.html</link>
+    <guid>https://www.grupopurion.pt/blog/acessorios-essenciais.html</guid>
+    <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+    <description>Um setup simples e funcional: preparação, armazenamento e limpeza — o que realmente faz diferença.</description>
+  </item>
+
+  <item>
+    <title>Horticultura indoor: o básico</title>
+    <link>https://www.grupopurion.pt/blog/horticultura-indoor-basico.html</link>
+    <guid>https://www.grupopurion.pt/blog/horticultura-indoor-basico.html</guid>
+    <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+    <description>Conceitos gerais para organizar um espaço de horticultura: luz, ar e estabilidade do ambiente.</description>
+  </item>
+
+  <item>
+    <title>Bem-estar: como ler rótulos e ingredientes</title>
+    <link>https://www.grupopurion.pt/blog/como-ler-rotulos-suplementos.html</link>
+    <guid>https://www.grupopurion.pt/blog/como-ler-rotulos-suplementos.html</guid>
+    <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+    <description>Uma forma prática de comparar suplementos: ingredientes, dose por porção e avisos — sem cair em marketing.</description>
+  </item>
+
+  <item>
+    <title>Conformidade e responsabilidade</title>
+    <link>https://www.grupopurion.pt/blog/conformidade-e-responsabilidade.html</link>
+    <guid>https://www.grupopurion.pt/blog/conformidade-e-responsabilidade.html</guid>
+    <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+    <description>Antes de comprar: idade, legislação local e escolhas responsáveis. Informação clara evita surpresas.</description>
+  </item>
+
+</channel>
+</rss>
